@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --navy-primary: #142D50;
+  --navy-deep: #102541;
+  --gold-royal: #D6AA46;
+  --gold-light: #E9C66F;
+  --ice-blue: #EAF3FC;
+  --white: #FFFFFF;
+  --soft-grey: #F4F6F9;
+  --slate-text: #263B55;
+  --muted-text: #64748B;
+  --border-subtle: #DCE4ED;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy-primary: var(--navy-primary);
+  --color-navy-deep: var(--navy-deep);
+  --color-gold-royal: var(--gold-royal);
+  --color-gold-light: var(--gold-light);
+  --color-ice-blue: var(--ice-blue);
+  --color-soft-grey: var(--soft-grey);
+  --color-slate-text: var(--slate-text);
+  --color-muted-text: var(--muted-text);
+  --color-border-subtle: var(--border-subtle);
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-editorial: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-manrope), var(--font-inter), system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--white);
+  color: var(--slate-text);
+  font-family: var(--font-manrope), var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-serif-display {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+.font-editorial {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+.gold-hairline {
+  background: linear-gradient(
+    90deg,
+    rgba(214, 170, 70, 0) 0%,
+    rgba(214, 170, 70, 0.85) 50%,
+    rgba(214, 170, 70, 0) 100%
+  );
+}
+
+.luxury-shadow {
+  box-shadow: 0 20px 50px -18px rgba(16, 37, 65, 0.14);
+}
+
+.luxury-card-shadow {
+  box-shadow: 0 12px 34px -14px rgba(20, 45, 80, 0.1);
 }

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#102541"/>
+      <stop offset="100%" stop-color="#18365F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg5)"/>
+  <!-- Institutional Heritage Facade Linework -->
+  <path d="M220 620 H980" stroke="#D6AA46" stroke-width="2.5"/>
+  <path d="M260 620 V370 H940 V620" stroke="#EAF3FC" stroke-width="1.8" stroke-opacity="0.65" fill="#142D50" fill-opacity="0.6"/>
+  <polygon points="240,370 600,200 960,370" fill="#102541" stroke="#D6AA46" stroke-width="2.5"/>
+  <polygon points="310,355 600,224 890,355" stroke="#E9C66F" stroke-width="1" stroke-opacity="0.6"/>
+  <!-- Columns -->
+  <g stroke="#EAF3FC" stroke-opacity="0.55" stroke-width="2">
+    <rect x="330" y="385" width="32" height="235" fill="#102541"/>
+    <rect x="440" y="385" width="32" height="235" fill="#102541"/>
+    <rect x="584" y="385" width="32" height="235" fill="#102541"/>
+    <rect x="728" y="385" width="32" height="235" fill="#102541"/>
+    <rect x="838" y="385" width="32" height="235" fill="#102541"/>
+  </g>
+  <!-- Pediment Emblem -->
+  <circle cx="600" cy="296" r="32" fill="#142D50" stroke="#E9C66F" stroke-width="2"/>
+  <path d="M600 278 V314 M582 296 H618" stroke="#E9C66F" stroke-width="3" stroke-linecap="round"/>
+  <rect x="64" y="64" width="1072" height="672" rx="22" stroke="#D6AA46" stroke-opacity="0.32" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF3FC"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg6)"/>
+  <!-- Recovery & Clinical Pathway Arcs -->
+  <path d="M160 600 C320 600, 380 460, 520 420 C660 380, 740 240, 1020 200" stroke="#142D50" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M160 600 C320 600, 380 460, 520 420 C660 380, 740 240, 1020 200" stroke="#D6AA46" stroke-width="8" stroke-opacity="0.18" stroke-linecap="round"/>
+  <!-- Milestone Nodes -->
+  <circle cx="280" cy="566" r="14" fill="#FFFFFF" stroke="#142D50" stroke-width="3"/>
+  <circle cx="520" cy="420" r="18" fill="#142D50" stroke="#D6AA46" stroke-width="3"/>
+  <circle cx="760" cy="276" r="14" fill="#FFFFFF" stroke="#D6AA46" stroke-width="3"/>
+  <circle cx="960" cy="208" r="22" fill="#D6AA46" stroke="#142D50" stroke-width="3"/>
+  <!-- Botanical / Hope Geometry -->
+  <path d="M520 420 C520 340, 580 300, 635 305 C625 360, 575 405, 520 420 Z" fill="#142D50" fill-opacity="0.08" stroke="#142D50" stroke-width="1.5"/>
+  <path d="M960 208 C960 140, 1015 110, 1065 115 C1055 165, 1010 198, 960 208 Z" fill="#D6AA46" fill-opacity="0.22" stroke="#D6AA46" stroke-width="1.5"/>
+  <rect x="64" y="64" width="1072" height="672" rx="22" stroke="#142D50" stroke-opacity="0.16" stroke-width="1.5"/>
+</svg>

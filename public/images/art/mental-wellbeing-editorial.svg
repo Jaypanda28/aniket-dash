@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142D50"/>
+      <stop offset="100%" stop-color="#0E2038"/>
+    </linearGradient>
+    <linearGradient id="gold3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D6AA46"/>
+      <stop offset="50%" stop-color="#E9C66F"/>
+      <stop offset="100%" stop-color="#D6AA46"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg3)"/>
+  <!-- Serene Equilibrium Waves -->
+  <path d="M80 460 C260 320, 420 560, 600 400 C780 240, 940 480, 1120 340" stroke="url(#gold3)" stroke-width="3" opacity="0.9"/>
+  <path d="M80 510 C260 370, 420 610, 600 450 C780 290, 940 530, 1120 390" stroke="#EAF3FC" stroke-width="1.5" opacity="0.38"/>
+  <path d="M80 410 C260 270, 420 510, 600 350 C780 190, 940 430, 1120 290" stroke="#EAF3FC" stroke-width="1.5" opacity="0.22"/>
+  <!-- Balanced Concentric Rings -->
+  <circle cx="600" cy="400" r="170" stroke="#D6AA46" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="600" cy="400" r="120" fill="#102541" stroke="#E9C66F" stroke-width="2"/>
+  <circle cx="600" cy="400" r="76" stroke="#EAF3FC" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="4 6"/>
+  <!-- Compass / Care Motif -->
+  <path d="M600 345 L616 384 L655 400 L616 416 L600 455 L584 416 L545 400 L584 384 Z" fill="#D6AA46" fill-opacity="0.25" stroke="#E9C66F" stroke-width="2"/>
+  <circle cx="600" cy="400" r="8" fill="#E9C66F"/>
+  <rect x="64" y="64" width="1072" height="672" rx="22" stroke="#E9C66F" stroke-opacity="0.3" stroke-width="1.5"/>
+</svg>

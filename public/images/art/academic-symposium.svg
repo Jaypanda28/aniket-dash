@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF3FC"/>
+      <stop offset="60%" stop-color="#F7FAFE"/>
+      <stop offset="100%" stop-color="#DCE9F7"/>
+    </linearGradient>
+    <linearGradient id="navy2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#142D50"/>
+      <stop offset="100%" stop-color="#102541"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg2)"/>
+  <circle cx="920" cy="180" r="240" fill="#D6AA46" fill-opacity="0.12"/>
+  <circle cx="260" cy="640" r="220" fill="#142D50" fill-opacity="0.06"/>
+  <!-- Architectural Academic Arch & Lectern -->
+  <path d="M360 660 V360 C360 227, 467 120, 600 120 C733 120, 840 227, 840 360 V660" stroke="#142D50" stroke-width="2.5" fill="#FFFFFF" fill-opacity="0.7"/>
+  <path d="M405 660 V365 C405 257, 492 170, 600 170 C708 170, 795 257, 795 365 V660" stroke="#D6AA46" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <!-- Classical Academic Columns -->
+  <rect x="430" y="340" width="28" height="320" rx="4" fill="#142D50" fill-opacity="0.12" stroke="#142D50" stroke-width="1.5"/>
+  <rect x="742" y="340" width="28" height="320" rx="4" fill="#142D50" fill-opacity="0.12" stroke="#142D50" stroke-width="1.5"/>
+  <!-- Open Academic Volume & Crest -->
+  <path d="M495 450 C535 432, 575 436, 600 456 C625 436, 665 432, 705 450 V565 C665 548, 625 552, 600 572 C575 552, 535 548, 495 565 Z" fill="url(#navy2)" stroke="#D6AA46" stroke-width="2.5"/>
+  <line x1="600" y1="456" x2="600" y2="572" stroke="#E9C66F" stroke-width="2"/>
+  <path d="M525 485 H575 M525 510 H575 M525 535 H565 M625 485 H675 M625 510 H675 M625 535 H665" stroke="#EAF3FC" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+  <!-- Crest Circle Above -->
+  <circle cx="600" cy="300" r="68" fill="#142D50" stroke="#D6AA46" stroke-width="3"/>
+  <path d="M600 258 V338 M574 274 C574 304, 626 304, 626 274" stroke="#E9C66F" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="56" y="56" width="1088" height="688" rx="20" stroke="#142D50" stroke-opacity="0.18" stroke-width="1.5"/>
+</svg>
